@@ -62,7 +62,7 @@ website:
           - extra/pca-morphological-traits.qmd
           - extra/prediction-alzheimer-disease.qmd
 
-     - section: "Solutions"
+      - section: "Solutions"
         contents:
           - pages/771-exercise-scaling-pca.qmd
           - pages/772-exercise-decision-trees.qmd
