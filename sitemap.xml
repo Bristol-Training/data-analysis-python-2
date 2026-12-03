@@ -1,187 +1,207 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/pca-morphological-traits.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_iris_clustering.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/feature-importance-analysis.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/aside_non_linear_regression.html</loc>
+    <lastmod>2026-12-02T22:00:53.995Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/prediction-alzheimer-disease.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_blob_inertia.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/aside_one_two_dimensional.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_find_largest_correlations.html</loc>
+    <lastmod>2026-12-02T22:00:53.992Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/aside_generate_linear_data.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/999-contributors.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_knn_animation.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/990-what-next.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/001-workspace-setup.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_find_bluest_pixel.html</loc>
+    <lastmod>2026-12-02T22:00:53.992Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/300-machine-learning.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_iris_correlation.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_diabetes_regression.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_cluster_bars.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/002-jupyter-notebooks.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/200-validation.html</loc>
+    <lastmod>2026-12-02T22:00:53.989Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_iris_correlation.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_kmeans_animation.html</loc>
+    <lastmod>2026-12-02T22:00:53.995Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_no_y_intercept.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/appendix_clustering.html</loc>
+    <lastmod>2026-12-02T22:00:53.994Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_knn_moons.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/301-iris-dataset.html</loc>
+    <lastmod>2026-12-03T02:02:03.024Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/appendix_scaling.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/500-hyperparameters.html</loc>
+    <lastmod>2026-12-02T22:00:53.990Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/appendix_clustering.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/980-summary.html</loc>
+    <lastmod>2026-12-02T22:00:53.990Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/091-loading-data.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/aside_generate_linear_data.html</loc>
+    <lastmod>2026-12-02T22:00:53.995Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_negative_correlation.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/091-loading-data.html</loc>
+    <lastmod>2026-12-02T22:00:53.989Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/100-fitting-data.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_overfit.html</loc>
+    <lastmod>2026-12-02T22:00:53.996Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/980-summary.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_moons.html</loc>
+    <lastmod>2026-12-02T22:00:53.996Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_find_largest_correlations.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_blobs.html</loc>
+    <lastmod>2026-12-02T22:00:53.995Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_blobs.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/400-nearest-neighbours.html</loc>
+    <lastmod>2026-12-03T02:12:57.684Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/200-validation.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/300-learning-paradigms.html</loc>
+    <lastmod>2026-12-02T22:54:53.183Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/appendix_clustering_images.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/pca-morphological-traits.html</loc>
+    <lastmod>2026-12-02T22:00:53.840Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/index.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/logistic-regression-housing.html</loc>
+    <lastmod>2026-12-02T22:00:53.839Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_pixel_correlation.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/medical-image-clustering.html</loc>
+    <lastmod>2026-12-02T22:00:53.839Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_find_bluest_pixel.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/index.html</loc>
+    <lastmod>2026-12-02T23:25:05.456Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/990-what-next.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/logistic-regression-cancer.html</loc>
+    <lastmod>2026-12-02T22:00:53.838Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_quadratic_plot.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/prediction-alzheimer-disease.html</loc>
+    <lastmod>2026-12-02T22:00:53.841Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_moons.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/extra/feature-importance-analysis.html</loc>
+    <lastmod>2026-12-02T22:00:53.837Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_cluster_bars.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_knn_moons.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/999-how-to.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/appendix_clustering_images.html</loc>
+    <lastmod>2026-12-02T22:00:53.994Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_colour_space_inertia.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_diabetes_regression.html</loc>
+    <lastmod>2026-12-02T22:00:53.992Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_blob_inertia.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_quadratic_plot.html</loc>
+    <lastmod>2026-12-02T22:00:53.996Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/999-contributors.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/300-machine-learning.html</loc>
+    <lastmod>2026-12-03T02:01:53.542Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_overfit.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/102-nearest-neighbours.html</loc>
+    <lastmod>2026-12-02T22:00:53.989Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/600-correlation.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/appendix_scaling.html</loc>
+    <lastmod>2026-12-02T22:00:53.994Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_iris_clustering.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/generate_knn_animation.html</loc>
+    <lastmod>2026-12-02T22:00:53.996Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/answer_gridsearch_knn_iris.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_no_y_intercept.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/aside_non_linear_regression.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/002-jupyter-notebooks.html</loc>
+    <lastmod>2026-12-02T22:00:53.988Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/500-hyperparameters.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/600-correlation.html</loc>
+    <lastmod>2026-12-02T22:00:53.990Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/102-nearest-neighbours.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_colour_space_inertia.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/generate_kmeans_animation.html</loc>
-    <lastmod>2025-04-01T10:41:58.201Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/320-unsupervised-learning.html</loc>
+    <lastmod>2026-12-03T02:06:54.522Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/pages/400-nearest-neighbours.html</loc>
-    <lastmod>2025-04-01T10:41:58.200Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/310-supervised-learning.html</loc>
+    <lastmod>2026-12-03T02:03:42.731Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/logistic-regression-housing.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/999-how-to.html</loc>
+    <lastmod>2026-12-02T22:00:53.991Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/logistic-regression-cancer.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/aside_one_two_dimensional.html</loc>
+    <lastmod>2026-12-02T22:00:53.995Z</lastmod>
   </url>
   <url>
-    <loc>https://Bristol-Training.github.io/applied-data-analysis-in-python/extra/medical-image-clustering.html</loc>
-    <lastmod>2025-04-01T10:41:58.166Z</lastmod>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/001-workspace-setup.html</loc>
+    <lastmod>2026-12-02T22:00:53.988Z</lastmod>
+  </url>
+  <url>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/330-reinforcement-learning.html</loc>
+    <lastmod>2026-12-03T02:10:02.130Z</lastmod>
+  </url>
+  <url>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_pixel_correlation.html</loc>
+    <lastmod>2026-12-02T22:00:53.994Z</lastmod>
+  </url>
+  <url>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_negative_correlation.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/answer_gridsearch_knn_iris.html</loc>
+    <lastmod>2026-12-02T22:00:53.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://Bristol-Training.github.io/data-analysis-python-2/pages/100-fitting-data.html</loc>
+    <lastmod>2026-12-02T22:00:53.989Z</lastmod>
   </url>
 </urlset>
