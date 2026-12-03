@@ -31,9 +31,16 @@ website:
           - pages/002-jupyter-notebooks.qmd
           - pages/091-loading-data.qmd
 
+      - section: "Machine Learning"
+        contents:
+          - pages/300-learning-paradigms.qmd
+          - pages/301-iris-dataset.qmd
+          - pages/310-supervised-learning.qmd
+          - pages/320-unsupervised-learning.qmd
+          - pages/330-reinforcement-learning.qmd
+
       - section: "Model fitting"
         contents:
-          - pages/300-machine-learning.qmd
           - pages/100-fitting-data.qmd
           - pages/200-validation.qmd
           - pages/102-nearest-neighbours.qmd

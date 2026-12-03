@@ -9,7 +9,7 @@ title: Machine Learning
 :::
 
 ::: {#answerN .callout-warning icon=false title='Trainer notes' collapse="true"}
-Recommended time: 15 minutes
+Recommended time: 10 minutes
 
 This section introduces the concept of machine learning and different models. To be read by the student.
 :::
