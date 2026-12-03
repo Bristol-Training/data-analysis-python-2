@@ -482,6 +482,16 @@ In this exercise…
 <section id="decision-trees" class="level4">
 <h4 class="anchored" data-anchor-id="decision-trees">Decision trees</h4>
 <p>A <strong>decision tree</strong> is a supervised model that makes a prediction by asking a sequence of yes/no questions about the features, such as <em>“Is the flipper length ≤ 207.5 mm?”</em>. Each question splits the data into two branches; at the end of each path, a <strong>leaf</strong> gives the prediction (a class for classification, a number for regression). Trees are popular because they are easy to read and explain, and because they do not need the features to be scaled.</p>
+<div id="0ed301b9" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="702-exercise-decision-trees_files/figure-html/cell-2-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Visualising the Tree</strong>. One strength of decision trees is that you can draw them and read off the exact logic the model uses. Each node in the diagram shows the splitting rule, number of samples that reach it, and the majority class.</p>
 </section>
 <section id="how-a-tree-chooses-its-questions-gini-impurity" class="level4">
 <h4 class="anchored" data-anchor-id="how-a-tree-chooses-its-questions-gini-impurity">How a tree chooses its questions: Gini impurity</h4>
@@ -503,7 +513,7 @@ G = 1 - \sum_k p_k^2
 <section id="the-data" class="level3">
 <h3 class="anchored" data-anchor-id="the-data">The data</h3>
 <p>We use the <a href="https://allisonhorst.github.io/palmerpenguins/">Palmer penguins dataset</a>: measurements of 344 penguins of three species (Adelie, Chinstrap and Gentoo) from islands in Antarctica. Our goal is to predict the species.</p>
-<div id="ce659291" class="cell" data-execution_count="1">
+<div id="b12c6b37" class="cell" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> train_test_split</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -517,7 +527,7 @@ G = 1 - \sum_k p_k^2
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    X, y, test_size<span class="op">=</span><span class="fl">0.2</span>, random_state<span class="op">=</span><span class="dv">42</span>, stratify<span class="op">=</span>y</span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>penguins.head()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-display" data-execution_count="1">
+<div class="cell-output cell-output-display" data-execution_count="14">
 <div>
 
 
@@ -607,30 +617,13 @@ Task 1 · Explore the data (3 min)
 <p>Make a seaborn pair plot of the four features coloured by species. Which single feature looks most useful to separate Gentoo penguins from the other two species? Which one separates Adelie from Chinstrap?</p>
 </div>
 </div>
-<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 2 · Gini impurity by hand (5 min)">
+<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 2 · Train and visualise a tree (4 min)">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Task 2 · Gini impurity by hand (5 min)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li>Write a function <code>gini(labels)</code> that calculates the Gini impurity of a pandas Series of class labels. (Hint: <code>labels.value_counts(normalize=True)</code> gives the fractions <span class="math inline">\(p_k\)</span>.)</li>
-<li>Calculate the impurity of the whole training set.</li>
-<li>Split the training set with the question <em>“flipper_length_mm ≤ 207.5?”</em> and calculate the impurity of each half and their weighted average. How much does this split reduce the impurity?</li>
-</ol>
-</div>
-</div>
-<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 3 · Train and visualise a tree (4 min)">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Task 3 · Train and visualise a tree (4 min)
+Task 2 · Train and visualise a tree (4 min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -641,26 +634,26 @@ Task 3 · Train and visualise a tree (4 min)
 </ol>
 </div>
 </div>
-<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 4 · Overfitting (5 min)">
+<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 3 · Overfitting (5 min)">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Task 4 · Overfitting (5 min)
+Task 3 · Overfitting (5 min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p>Train trees with <code>max_depth</code> from 1 to 10 (use <code>random_state=42</code>). For each one, record the accuracy on the <strong>training</strong> set and on the <strong>test</strong> set. Plot both curves with <code>sns.lineplot</code>. What happens to each accuracy as the tree gets deeper? Which depth would you choose?</p>
 </div>
 </div>
-<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 5 · A random forest (5 min)">
+<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 4 · A random forest (5 min)">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Task 5 · A random forest (5 min)
+Task 4 · A random forest (5 min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -670,19 +663,7 @@ Task 5 · A random forest (5 min)
 </ol>
 </div>
 </div>
-<div id="exampleN" class="callout callout-style-default callout-note no-icon callout-titled" title="Task 6 · Feature importance (3 min)">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Task 6 · Feature importance (3 min)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Both models have a <code>feature_importances_</code> attribute, which measures how much each feature reduced the impurity across all the splits. Make a seaborn bar plot comparing the importances of the four features in the tree of Task 3 and the forest of Task 5. What differences do you notice?</p>
-</div>
-</div>
+<p>::: {#exampleN .callout-note icon=false title=’Task 5 Both models have a <code>feature_importances_</code> attribute, which measures how much each feature reduced the impurity across all the splits. Make a seaborn bar plot comparing the importances of the four features in the tree of Task 3 and the forest of Task 5. What differences do you notice? :::</p>
 </section>
 <section id="going-further-optional" class="level3">
 <h3 class="anchored" data-anchor-id="going-further-optional">Going further (optional)</h3>
