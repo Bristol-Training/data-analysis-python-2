@@ -46,6 +46,12 @@ website:
           - pages/102-nearest-neighbours.qmd
           - pages/500-hyperparameters.qmd
 
+      - section: "Exercises"
+        contents:
+          - pages/701-exercise-scaling-pca.qmd
+          - pages/702-exercise-decision-trees.qmd
+          - pages/703-exercise-image-clustering.qmd
+
       - section: "Discussion"
         contents:
           - pages/990-what-next.qmd
@@ -55,7 +61,13 @@ website:
           - extra/feature-importance-analysis.qmd
           - extra/pca-morphological-traits.qmd
           - extra/prediction-alzheimer-disease.qmd
-          
+
+     - section: "Solutions"
+        contents:
+          - pages/771-exercise-scaling-pca.qmd
+          - pages/772-exercise-decision-trees.qmd
+          - pages/773-exercise-image-clustering.qmd
+
       - section: About
         contents:
           - pages/999-how-to.qmd

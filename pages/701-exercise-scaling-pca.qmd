@@ -1,0 +1,96 @@
+---
+title: "Exercise 1: Feature scaling and PCA"
+jupyter: python3
+---
+
+::: {#highlights .callout-note icon=false title='In this exercise...'}
+- Understand why distance-based models need features on similar scales
+- Standardise features with `StandardScaler` inside a pipeline
+- Reduce the number of features with Principal Component Analysis (PCA)
+- Choose the number of principal components with a grid search
+
+:::
+
+## Key concepts
+
+### Feature scaling
+
+Many models, such as k-nearest neighbours (kNN), decide which points are "close" using the **Euclidean distance**. This assumes that one unit along every axis is equally important. If one feature varies between 11 and 15 (alcohol, in %) and another between 300 and 1700 (proline, in mg/L), the second one completely dominates the distance and the first one is effectively ignored.
+
+**Standardisation** fixes this by transforming every feature $x$ so that it has mean 0 and standard deviation 1:
+
+$$
+x^{\prime} = \frac{x - \mu}{\sigma}
+$$
+
+In scikit-learn this is done by `StandardScaler`. The mean $\mu$ and standard deviation $\sigma$ must be calculated on the **training set only**, and then applied to the test set. A **pipeline** (`make_pipeline`) chains the scaler and the model together so that this happens automatically every time we call `fit`, `score` or `predict`.
+
+Not all models need scaling: decision trees and random forests compare one feature at a time with a threshold, so the units do not matter (see [Exercise 2](702-exercise-decision-trees.qmd)).
+
+### Dimensionality reduction with PCA
+
+Adding more features can help a model, but distance-based models suffer from the **curse of dimensionality**: in many dimensions all points are far from each other, and the idea of a "neighbourhood" becomes less meaningful. Many features are also correlated, so they carry redundant information.
+
+**Principal Component Analysis (PCA)** creates new features, the *principal components*, which are linear combinations of the original ones. The first component points in the direction of largest variance in the data, the second in the direction of largest remaining variance (perpendicular to the first), and so on. Keeping only the first few components gives a smaller dataset that keeps most of the information. The fraction of the variance captured by each component is given by `explained_variance_ratio_`.
+
+PCA looks for directions of large *variance*, so it is also sensitive to the units: **scale first, then apply PCA**.
+
+## The data
+
+We use the [wine dataset](https://scikit-learn.org/stable/datasets/toy_dataset.html#wine-dataset): chemical measurements of 178 wines from three grape varieties (classes 0, 1 and 2). Our goal is to predict the variety from the measurements.
+
+```{python}
+from sklearn.datasets import load_wine
+
+X, y = load_wine(as_frame=True, return_X_y=True)
+y = y.astype("category")  # makes seaborn use a categorical colour palette
+X.head()
+```
+
+## Tasks
+
+::: {#exampleN .callout-note icon=false title='Task 1 · Explore the scales (3 min)'}
+Use `X.describe()` to look at the range of each feature. Which features have the smallest and largest values? Then make a scatter plot of `alcohol` against `proline` coloured by `y` with seaborn. Do the three classes look easy to separate?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 2 · kNN without scaling (4 min)'}
+Using only the two features `alcohol` and `proline`:
+
+1. Split the data with `train_test_split(..., random_state=42)`.
+2. Fit a `KNeighborsClassifier()` and calculate its accuracy on the test set.
+3. Plot the decision boundary with `DecisionBoundaryDisplay.from_estimator` and the data points on top. What is strange about the shape of the regions?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 3 · Add a scaling step (3 min)'}
+Build a pipeline with `make_pipeline(StandardScaler(), KNeighborsClassifier())`, fit it on the same two features, and compare its accuracy and decision boundary with Task 2.
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 4 · Use all the features (4 min)'}
+Split the full dataset `X` (all 13 features) with `random_state=42`. Compare the test accuracy of kNN **with** and **without** a `StandardScaler`. Does scaling matter more or less than with two features?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 5 · Explore the principal components (6 min)'}
+1. Scale all 13 features and fit `PCA()` (keeping all components).
+2. Plot the cumulative explained variance (`explained_variance_ratio_.cumsum()`) against the number of components with `sns.lineplot`. How many components do you need to keep 80% of the variance?
+3. Transform the data with a 2-component PCA and make a scatter plot of the first two components coloured by `y`.
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 6 · PCA in a pipeline (10 min)'}
+1. Build the pipeline `StandardScaler()` → `PCA(n_components=2)` → `KNeighborsClassifier()`, fit it on the training set of Task 4 and calculate its test accuracy.
+2. Use `GridSearchCV` to try `pca__n_components` from 1 to 13. Which number of components is chosen, and what is the test accuracy?
+3. Plot the mean cross-validation score (`cv_results_["mean_test_score"]`) against the number of components.
+:::
+
+## Going further (optional)
+
+::: {#exampleN .callout-note icon=false title='Extension'}
+- Repeat Tasks 2–4 with the iris dataset (`load_iris`). Does scaling make as big a difference? Why? (Hint: look at the range of each feature.)
+- Replace `StandardScaler` with `MinMaxScaler`, which rescales every feature to the range 0–1. Does the accuracy change?
+:::
+
+::: {#keypointsN .callout-important icon=false title='Key points'}
+- Distance-based models (kNN, k-means, PCA, SVMs...) are sensitive to the units of the features: **scale them first**.
+- Put the scaler inside a **pipeline** so it is fitted on the training data only.
+- **PCA** combines correlated features into a few principal components that keep most of the variance.
+- The number of components is a hyperparameter: choose it with cross-validation.
+:::

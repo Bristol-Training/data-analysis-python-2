@@ -1,0 +1,104 @@
+---
+title: "Exercise 3: Clustering images"
+jupyter: python3
+---
+
+::: {#highlights .callout-note icon=false title='In this exercise...'}
+- Represent an image as a table of pixels with red, green and blue features
+- Group the colours of an image with k-means clustering
+- Choose the number of clusters with the elbow method
+- Use clustering to segment and measure features in several images
+
+:::
+
+## Key concepts
+
+### Images are data
+
+A digital colour image is a grid of **pixels**. Each pixel has three values, the intensity of **red**, **green** and **blue** (RGB), usually between 0 and 255. In Python an image is a 3D array of shape *(height, width, 3)*. If we **reshape** it into a 2D table with one row per pixel and three columns (R, G, B), each pixel becomes an *instance* with three *features*, and we can apply the same machine learning tools as for any other table.
+
+### Clustering colours with k-means
+
+**Clustering** is an unsupervised task: grouping instances that are similar to each other, without any labels. **k-means** is the most common algorithm. Given a number of clusters $k$, it:
+
+1. places $k$ cluster centres (*centroids*) in the data,
+2. assigns each point to its nearest centroid,
+3. moves each centroid to the mean of the points assigned to it,
+4. repeats steps 2 and 3 until the assignments stop changing.
+
+Applied to pixels, the data space is the **colour space**, and each centroid is a representative colour. Replacing every pixel by the colour of its centroid gives an image with only $k$ colours (**colour quantisation**). If the colours correspond to different objects, for example dark mole and lighter skin, the clusters **segment** the image into regions that we can measure.
+
+### Choosing the number of clusters
+
+$k$ is a hyperparameter. A common heuristic is the **elbow method**: plot the *inertia* (the sum of squared distances of each point to its centroid) against $k$. Inertia always decreases as $k$ grows, but beyond a certain point (the "elbow") adding clusters gives little improvement. In practice, the right $k$ also depends on the question: two clusters may be enough to separate a mole from skin, while more are needed to reproduce the image faithfully.
+
+## The data
+
+We use three photographs of skin moles. Download them and save them in your working directory:
+
+- [mole.jpg](../extra/data/mole.jpg)
+- [mole2.jpg](../extra/data/mole2.jpg)
+- [mole3.jpg](../extra/data/mole3.jpg)
+
+```{python}
+import numpy as np
+from PIL import Image
+
+# Change this to the folder where you saved the images
+image_dir = "extra/data"
+
+img = np.array(Image.open(f"{image_dir}/mole.jpg")) / 255  # scale values to 0–1
+img.shape
+```
+
+## Tasks
+
+::: {#exampleN .callout-note icon=false title='Task 1 · Look at the image (2 min)'}
+Display the image with `plt.imshow`. What do the three numbers in `img.shape` represent? How many pixels does the image have?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 2 · From image to table (3 min)'}
+1. Reshape the image into a 2D array with one row per pixel and three columns (hint: `img.reshape(-1, 3)`).
+2. Store it in a pandas DataFrame with columns `Red`, `Green` and `Blue`.
+3. Take a random sample of 5% of the pixels (`sample(frac=0.05, random_state=42)`), which we will use to explore and fit the models faster.
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 3 · Explore the colour space (3 min)'}
+Make a seaborn scatter plot of `Red` against `Green` for the sample, colouring each point with the pixel's own colour (pass `c=pixels_sample.to_numpy()` to `sns.scatterplot`). Can you see groups of colours? How strongly are the channels related?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 4 · Cluster the colours (5 min)'}
+1. Fit `KMeans(n_clusters=5, n_init=10, random_state=42)` on the pixel sample.
+2. Display the 5 cluster centres as a colour palette (hint: `plt.imshow([kmeans.cluster_centers_])`).
+3. Use `kmeans.predict` to assign **every** pixel of the image to a cluster, replace each pixel by its cluster centre, reshape back to the original image shape and plot it next to the original.
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 5 · How many clusters? (5 min)'}
+1. Fit k-means on the sample for $k$ from 1 to 10 and record `kmeans.inertia_` each time. Plot the inertia against $k$ with `sns.lineplot`. Where is the elbow?
+2. Show the clustered image for $k$ = 2, 4 and 8. What is each value of $k$ good for?
+:::
+
+::: {#exampleN .callout-note icon=false title='Task 6 · Measure the moles in several images (7 min)'}
+We want to compare the size of the mole in the three images.
+
+1. Load the three images in a loop and build a single pixel table with an extra column `image` that records which file each pixel came from.
+2. Fit k-means with **2 clusters** on a 5% sample of all the pixels together, so that "dark" means the same in every image.
+3. Find which cluster is the mole: the one whose centroid is darkest (smallest sum of R, G and B).
+4. Calculate the percentage of each image covered by the mole, plot it with `sns.barplot`, and show the mole mask of each image.
+:::
+
+## Going further (optional)
+
+::: {#exampleN .callout-note icon=false title='Extension: data augmentation'}
+Medical image datasets are often small. **Data augmentation** creates modified copies of existing images (rotated, flipped, blurred, with different brightness...) to give a model more varied training data.
+
+1. Create a flipped (`np.fliplr(img)`), a rotated (`np.rot90(img)`) and a darker (`img * 0.7`) version of `mole.jpg`.
+2. Use the 2-cluster model of Task 6 to measure the mole area in each version. Which transformations change the measurement? What does this tell you about which augmentations are "safe" for this task?
+:::
+
+::: {#keypointsN .callout-important icon=false title='Key points'}
+- An image is a 3D array; **reshaped** to one row per pixel, it becomes a table with R, G and B features.
+- **k-means** groups pixels with similar colours; replacing each pixel by its centroid reduces the image to $k$ colours.
+- The **elbow method** helps choose $k$, but the best value depends on the question (segmentation vs. faithful reproduction).
+- Clustering can **segment** and **measure** features across many images, but the results must be checked: cluster numbers are arbitrary, and anything with a similar colour ends up in the same cluster.
+:::
